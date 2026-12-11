@@ -14,11 +14,5 @@ class LoginPage{
         this.assertion=page.locator("//div[text()='Swag Labs']")
 
     }
-    async loginmethod(url:string,username:string,password:string){
-        await this.page.goto(url)
-        await this.username.fill(username)
-        await this.password.fill(password)
-        await this.loginbutton.click()
-    }
 }
 export default LoginPage
